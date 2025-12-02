@@ -1,0 +1,1 @@
+Docsha est une application qui permet de publier et de télécharger des TD exercices cochés de n'importe quel type que ce soit en mathématiques physiques dans toutes les matières il permet aux étudiants ayant objectif d'être meilleur de s'améliorer et de grandir dans leurs compétences distinctives.
